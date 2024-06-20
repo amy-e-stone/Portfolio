@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Amy's portfolio</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css"> <!-- Bootstrap Library CSS -->
+    <link rel="stylesheet" href="css/portfolio.css"> <!-- Custom CSS -->
+</head>
+
+<!-- '#' references IDs, '.' references classes -->
+<!-- Classes are used for multiple elements with the same style, such as buttons -->
+<!-- IDs are used for unique elements with unique styles -->
+
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav nav-underline mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#about-me">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+    </nav>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="py-5">
+        <div class="container m-5 p-5 mx-auto">
+            <div id="Hello-Im-Amy">
+                <h1 class="mb-5">Hello, I'm Amy</h1>
+            </div>
+            <div class="row">
+                <p>
+                    Welcome to my portfolio! I have over 12 years of experience as a graphics technician at CORYS
+                    Simulation, where I created graphics for simulators using proprietary software tools. Observing the
+                    work of the developers at CORYS sparked my interest in computer science, leading me to pursue a
+                    degree in the field at the University of Florida. I am excited about transitioning into software
+                    development and eager to apply my new skills and knowledge. My portfolio showcases projects that
+                    demonstrate my skills and commitment to growth in software development.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container m-5 p-5 mx-auto">
+            <h1 class="mb-5">Projects</h1>
+            <div class="row">
+                <!-- Project card 1 -->
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                    <div class="card mx-auto h-100 custom-card">
+                        <!-- "alt" is a description of the image if it does not render -->
+                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Name</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-center">
+                            <a href="#" class="link">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project card 2 -->
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                    <div class="card mx-auto h-100 custom-card">
+                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Name</h5>
+                            <p class="card-text">Short text length, same hieght.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-center">
+                            <a href="#" class="link">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project card 3 -->
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                    <div class="card mx-auto h-100 custom-card">
+                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Name</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-center">
+                            <a href="#" class="link">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container m-5 p-5 mx-auto">
+            <h1 class="mb-5">Skills</h1>
+            <div class="row">
+                <!-- Programming Languages Section -->
+                <div class="skills-section">
+                    <h2>Programming Languages</h2> <!-- Add more icons as projects get done! -->
+                    <div class="icons-row">
+                        <svg viewBox="0 0 128 128" class="cpp-icon">
+                            <path fill="#004482"
+                                d="M63.443 0c-1.782 0-3.564.39-4.916 1.172L11.594 28.27C8.89 29.828 6.68 33.66 6.68 36.78v54.197c0 1.562.55 3.298 1.441 4.841l-.002.002c.89 1.543 2.123 2.89 3.475 3.672l46.931 27.094c2.703 1.562 7.13 1.562 9.832 0h.002l46.934-27.094c1.352-.78 2.582-2.129 3.473-3.672.89-1.543 1.441-3.28 1.441-4.843V36.779c0-1.557-.55-3.295-1.441-4.838v-.002c-.891-1.545-2.121-2.893-3.473-3.67L68.359 1.173C67.008.39 65.226 0 63.443 0zm.002 26.033c13.465 0 26.02 7.246 32.77 18.91l-16.38 9.479c-3.372-5.836-9.66-9.467-16.39-9.467-10.432 0-18.922 8.49-18.922 18.924S53.013 82.8 63.445 82.8c6.735 0 13.015-3.625 16.395-9.465l16.375 9.477c-6.746 11.662-19.305 18.91-32.77 18.91-20.867 0-37.843-16.977-37.843-37.844s16.976-37.844 37.843-37.844v-.002zM92.881 57.57h4.201v4.207h4.203v4.203h-4.203v4.207h-4.201V65.98h-4.207v-4.203h4.207V57.57zm15.765 0h4.208v4.207h4.203v4.203h-4.203v4.207h-4.208V65.98h-4.205v-4.203h4.205V57.57z" />
+                        </svg>
+
+                        <svg viewBox="0 0 128 128" class="html-icon">
+                            <path fill="#E44D26"
+                                d="M19.569 27l8.087 89.919 36.289 9.682 36.39-9.499L108.431 27H19.569zM91.61 47.471l-.507 5.834L90.88 56H48.311l1.017 12h40.54l-.271 2.231-2.615 28.909-.192 1.69L64 106.964v-.005l-.027.012-22.777-5.916L39.65 84h11.168l.791 8.46 12.385 3.139.006-.234v.012l12.412-2.649L77.708 79H39.153l-2.734-30.836L36.152 45h55.724l-.266 2.471zM27.956 1.627h5.622v5.556h5.144V1.627h5.623v16.822h-5.623v-5.633h-5.143v5.633h-5.623V1.627zm23.782 5.579h-4.95V1.627h15.525v5.579h-4.952v11.243h-5.623V7.206zm13.039-5.579h5.862l3.607 5.911 3.603-5.911h5.865v16.822h-5.601v-8.338l-3.867 5.981h-.098l-3.87-5.981v8.338h-5.502V1.627zm21.736 0h5.624v11.262h7.907v5.561H86.513V1.627z" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Frameworks and Libraries Section -->
+                <div class="skills-section">
+                    <h2>Frameworks and Libraries</h2>
+                    <div class="icons-row">
+                        <!-- Add icons here -->
+                    </div>
+                </div>
+                <!-- Tools and Technologies Section -->
+                <div class="skills-section">
+                    <h2>Tools and Technologies</h2>
+                    <div class="icons-row">
+                        <!-- Add icons here -->
+                    </div>
+                </div>
+                <!-- Other Section -->
+                <div class="skills-section">
+                    <h2>Other</h2>
+                    <div class="icons-row">
+                        <!-- Add icons here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="py-5">
+        <div class="container m-5 p-5 mx-auto">
+            <h1 class="mb-5">Resume</h1>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>You can download my resume by clicking the link below:</p>
+                    <!-- this is a dummy path for testing -->
+                    <a href="path/to/your/resume.pdf" class="btn btn-light mt-5" download>Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container m-5 p-5 mx-auto">
+            <h1 class="mb-5">Contact Me</h1>
+            <div class="row">
+                <!-- this is a dummy link for testing -->
+                <form action="https://httpbin.org/get" method="GET">
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Your Email"
+                            required>
+                    </div>
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject"
+                            required>
+                    </div>
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Your Message"
+                            required></textarea>
+                    </div>
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="phone" class="form-label">Phone Number (optional)</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="Your Phone Number">
+                    </div>
+                    <div class="col-md-6 mb-3 mx-auto">
+                        <label for="company" class="form-label">Company/Organization (optional)</label>
+                        <input type="text" class="form-control" id="company" name="company"
+                            placeholder="Your Company or Organization">
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-light mt-5 mb-5">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

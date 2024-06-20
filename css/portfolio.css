@@ -1,0 +1,130 @@
+/* Bootstrap CSS is currently being used. */
+/* Custom styles can be added here if needed, and they will override Bootstrap styles. */
+/* custom.css example, overriding the Bootstrap navbar color */
+/*.navbar {
+    background-color: #ff6347; /* Custom color */
+/*}*/
+
+/* '#' references IDs, '.' references classes */
+/* Classes are used for multiple elements with the same style, such as buttons */
+/* IDs are used for unique elements with unique styles */
+
+/* Animations */
+#Hello-Im-Amy {
+    animation-duration: .75s;
+    animation-name: dropbounce; /* Can be named whatever I want, animations are defined by me @keyframes */
+    animation-timing-function: ease-in-out; /* Smooth start and end */
+}
+
+@keyframes dropbounce { 
+    0% {
+        transform: translateY(-1000px); /* Start from above the viewport */
+    }
+    70% {
+        transform: translateY(0); /* Reach the original position */
+    }
+    85% {
+        transform: translateY(-20px); /* Bounce up a little */
+    }
+    100% {
+        transform: translateY(0); /* Settle back to the original position */
+    }
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s; /* adds a smooth transition to the transform */
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+/* Navbar and scrolling */
+.nav-item {
+    margin: 10px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* About Me Section */
+#about-me {
+    text-align: center;
+}
+
+#about-me h1 {
+    color: #000000;
+}
+
+/* Projects Section */
+#projects {
+    text-align: center;
+}
+
+#projects h1 {
+    color: #000000;
+}
+
+.custom-card {
+    width: 16rem;
+}
+
+.card-footer {
+    min-height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-footer .link {
+    display: block;
+    text-align: center;
+}
+
+/* Skills Section */
+#skills h1 {
+    text-align: center;
+}
+
+.skills-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-section h2 {
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+.icons-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between icons */
+}
+
+.cpp-icon {
+    width: 75px;
+    height: 75px;
+}
+
+.html-icon {
+    width: 75px;
+    height: 75px;
+}
+
+/* Resume Section */
+#resume {
+    text-align: center;
+}
+
+/* Contact Me Section */
+#contact h1 {
+    text-align: center;
+}
+
+
+
+
