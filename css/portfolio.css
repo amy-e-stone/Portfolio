@@ -42,12 +42,14 @@
 }
 
 /* Navbar and scrolling */
-.nav-item {
-    margin: 10px;
-}
-
 html {
     scroll-behavior: smooth;
+}
+
+@media (max-width: 480px) {
+    .custom-margin {
+        margin: 0 20px;
+    }
 }
 
 /* About Me Section */
@@ -70,6 +72,7 @@ html {
 
 .custom-card {
     width: 16rem;
+    margin-bottom: 100px;
 }
 
 .card-footer {
@@ -82,6 +85,12 @@ html {
 .card-footer .link {
     display: block;
     text-align: center;
+}
+
+@media (max-width: 992px) {
+    .custom-card-container {
+        margin-bottom: 100px !important; /* Custom bottom margin for screens 992px and below */
+    }
 }
 
 /* Skills Section */

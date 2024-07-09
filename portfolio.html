@@ -15,33 +15,29 @@
 <!-- IDs are used for unique elements with unique styles -->
 
 
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-underline mx-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="#about-me">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#resume">Resume</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
+<body id="top">
+
+    <!-- Navigation Section -->
+    <nav class="bg-body-tertiary sticky-top">
+        <ul class="navbar flex-row d-flex justify-content-center navbar-nav nav-underline custom-margin">
+            <li class="nav-item">
+                <a class="nav-link" href="#top">About</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#resume">Resume</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+            </li>
+        </ul>
     </nav>
+
 
     <!-- About Me Section -->
     <section id="about-me" class="py-5">
@@ -68,7 +64,7 @@
             <h1 class="mb-5">Projects</h1>
             <div class="row">
                 <!-- Project card 1 -->
-                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
                         <!-- "alt" is a description of the image if it does not render -->
                         <img src="images/temp_project.png" class="card-img-top" alt="...">
@@ -83,7 +79,7 @@
                     </div>
                 </div>
                 <!-- Project card 2 -->
-                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
                         <img src="images/temp_project.png" class="card-img-top" alt="...">
                         <div class="card-body">
@@ -96,7 +92,7 @@
                     </div>
                 </div>
                 <!-- Project card 3 -->
-                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center">
+                <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
                         <img src="images/temp_project.png" class="card-img-top" alt="...">
                         <div class="card-body">
