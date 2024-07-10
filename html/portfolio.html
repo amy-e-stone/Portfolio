@@ -6,8 +6,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Amy's portfolio</title>
-    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css"> <!-- Bootstrap Library CSS -->
-    <link rel="stylesheet" href="css/portfolio.css"> <!-- Custom CSS -->
+    <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css"> <!-- Bootstrap Library CSS -->
+    <link rel="stylesheet" href="/css/portfolio.css"> <!-- Custom CSS -->
 </head>
 
 <!-- '#' references IDs, '.' references classes -->
@@ -67,7 +67,7 @@
                 <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
                         <!-- "alt" is a description of the image if it does not render -->
-                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <img src="/assets/images/temp_project.png" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Project Name</h5>
                             <p class="card-text">Some quick example text to build on the card title and make up the bulk
@@ -81,7 +81,7 @@
                 <!-- Project card 2 -->
                 <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
-                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <img src="/assets/images/temp_project.png" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Project Name</h5>
                             <p class="card-text">Short text length, same hieght.</p>
@@ -94,7 +94,7 @@
                 <!-- Project card 3 -->
                 <div class="col-12 col-md-12 col-lg-4 mb-4 d-flex justify-content-center custom-card-container">
                     <div class="card mx-auto h-100 custom-card">
-                        <img src="images/temp_project.png" class="card-img-top" alt="...">
+                        <img src="/assets/images/temp_project.png" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Project Name</h5>
                             <p class="card-text">Some quick example text to build on the card title and make up the bulk
@@ -162,8 +162,8 @@
             <div class="row">
                 <div class="col-12 text-center">
                     <p>You can download my resume by clicking the link below:</p>
-                    <!-- this is a dummy path for testing -->
-                    <a href="path/to/your/resume.pdf" class="btn btn-light mt-5" download>Download Resume</a>
+                    <!-- 'target="_blank"' opens the download in a new browser tab' -->
+                    <a href="/assets/resume/resume.pdf" class="btn btn-light mt-5" target="_blank">Download Resume</a>
                 </div>
             </div>
         </div>
@@ -174,8 +174,7 @@
         <div class="container m-5 p-5 mx-auto">
             <h1 class="mb-5">Contact Me</h1>
             <div class="row">
-                <!-- this is a dummy link for testing -->
-                <form action="https://httpbin.org/get" method="GET">
+                <form id="contactForm" action="http://localhost:3000/send-email" method="POST">
                     <div class="col-md-6 mb-3 mx-auto">
                         <label for="name" class="form-label">Name</label>
                         <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
@@ -208,11 +207,37 @@
                         <button type="submit" class="btn btn-light mt-5 mb-5">Submit</button>
                     </div>
                 </form>
+                <div id="confirmationMessage" class="text-center mt-3" style="display:none;">
+                    <p>Thank you for contacting me! I will get back to you shortly.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> <!-- jQuery is a JavaScript library that simplifies HTML document traversal (jQuery selectors), event handling, and AJAX. -->
+    <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script> <!-- Bootstrap JavaScript -->
+    
+    <!-- This script prevents going to a new page after submit button is clicked -->
+    <script>
+        $(document).ready(function() { // Wait until the DOM (Document Object Model) is fully loaded (it is stored in browser's memory). The browser reads the html and stores it in a tree data structure.
+            $('#contactForm').submit(function(event) { // Attach a submit event handler to the form
+                event.preventDefault(); // Prevent the form from submitting via the browser
+
+                $.ajax({ // AJAX: Send data to the server without reloading the page
+                    type: 'POST', // Set the request type to POST
+                    url: $('#contactForm').attr('action'), // Set the request URL from the form's action attribute
+                    data: $('#contactForm').serialize(), // Serialize the form data for submission
+                    success: function(response) { // Define a function to handle a successful response
+                        $('#confirmationMessage').show(); // Show the confirmation message
+                        $('#contactForm')[0].reset(); // Reset the form fields
+                    },
+                    error: function(error) { // Define a function to handle errors
+                        alert('There was an error sending your message. Please try again later.'); // Show an error message
+                    }
+                });
+            });
+        });
+    </script>
 
 </body>
 
