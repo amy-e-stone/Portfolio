@@ -6,8 +6,8 @@
 /*}*/
 
 /* '#' references IDs, '.' references classes */
-/* Classes are used for multiple elements with the same style, such as buttons */
 /* IDs are used for unique elements with unique styles */
+/* Classes are used for multiple elements with the same style, such as buttons */
 
 /* Animations */
 #Hello-Im-Amy {
@@ -114,14 +114,16 @@ html {
     gap: 20px; /* Space between icons */
 }
 
-.cpp-icon {
+#cpp-icon {
     width: 75px;
     height: 75px;
+    fill:#004482;
 }
 
-.html-icon {
+#html-icon {
     width: 75px;
     height: 75px;
+    fill:#E44D26;
 }
 
 /* Resume Section */
@@ -132,6 +134,18 @@ html {
 /* Contact Me Section */
 #contact h1 {
     text-align: center;
+}
+
+#linkedin-icon {
+    width: 50px;
+    height: 50px;
+    fill: #0A66C2;
+}
+
+#github-icon {
+    width: 50px;
+    height: 50px;
+    fill: #000000;
 }
 
 
