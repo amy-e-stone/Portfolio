@@ -119,19 +119,13 @@ html {
 .icons-row {
     display: flex;
     justify-content: center;
-    gap: 20px; /* Space between icons */
+    flex-wrap: wrap;
+    gap: clamp(24px, 4vw, 48px); /* Space between icons */
 }
 
-#cpp-icon {
+.tech-icon {
     width: 75px;
     height: 75px;
-    fill:#004482;
-}
-
-#html-icon {
-    width: 75px;
-    height: 75px;
-    fill:#E44D26;
 }
 
 /* Resume Section */
